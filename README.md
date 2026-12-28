@@ -16,6 +16,7 @@ agent (or Craig) might need lives here, not in anyone's context window.
 | `standing-rules.md` | **The enforced set.** 14 standing rules (R1–R14), each with the incident that created it and the mechanism that enforces it. Every coding-agent brief links this file. This outranks everything else in the repo. |
 | `brief-snippet.md` | Copy-paste block for coordinator/worker/validator briefs — links the standing rules and names the ones that bite most often. |
 | `workflow/` | Centralized game-dev workflow (pre/post-work checklists, QA, CI, visual verification, performance discipline) — the process source of truth for all game repos. Defers to `standing-rules.md` on hard rules. |
+| [3D materials and lighting](knowledge/lessons/3d-materials-and-lighting.md) | Choose and test eight rendering techniques at gameplay distance, from muddy footprints to reflections and character lighting. |
 | `research/` | Topic research briefs (Steam vs mobile, launch playbooks, texturing, AI-assisted pipelines). One topic per file, dated, sources cited. |
 | `transcripts/` | Video transcripts, one file per video, with a 3–5 bullet summary at the top. |
 | `TRANSCRIPTION.md` | How we transcribe videos (methods tried, what works, what doesn't). |
