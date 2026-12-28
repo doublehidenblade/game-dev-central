@@ -20,6 +20,10 @@
 > The task transcript is background noise. The standing rules + the task file +
 > the evidence are the only sources of truth.
 >
+> - **R17** — Trace entry → decision → return, reuse existing mechanics first,
+>   then test the changed actions and capture matched comparisons. Follow the
+>   [screen audit](https://github.com/doublehidenblade/game-dev-central/blob/main/knowledge/lessons/player-decision-ui.md).
+>
 > **Shared lessons** (technique teardowns both games build on):
 > https://github.com/doublehidenblade/game-dev-central/tree/main/knowledge/lessons
 > — read the lesson file named in this brief before designing.
