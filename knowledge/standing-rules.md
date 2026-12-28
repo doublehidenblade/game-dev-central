@@ -205,6 +205,23 @@ that can't be opened in the editor is not shippable.
 - **Enforced by:** CI round-trip check — every named track in the repo loads
   in the editor and re-saves byte-clean.
 
+## R17 — Check the entry, the decision and the return path together
+
+Trace the player's route and inspect existing mechanics first. Reuse their
+actions, ledgers, controls and tutorial. Preserve enough space for comparisons.
+Show each fact once, put current effects next to their causes, and reserve
+emphasis for real risk, a selection or a pending choice. Exercise back, cancel
+and confirm from every distinct entry context touched by the change.
+
+- **Why:** 2026-12-28 — the marching army sheet repeated rank and route,
+  highlighted an ordinary redirect, and offered an old order where players
+  needed current composition, effects and commands. Shrinking the sheet would
+  have concealed the information needed to make those decisions.
+- **Enforced by:** the [screen audit](lessons/player-decision-ui.md) in the
+  coding brief. Review requires a route inventory, an action-state check and
+  paired captures from the same save and viewport. Distinguish static coverage
+  from tested routes and simulated runs from phone verification.
+
 ---
 
 ## How rules get reminded (the loop that makes this more than an archive)
